@@ -1,0 +1,251 @@
+/* components.css - стили компонентов (кнопки, карточки, формы) */
+
+/* Navigation Links */
+.nav-link {
+  font-size: var(--font-size-xs);
+  color: var(--color-black);
+  opacity: 0.8;
+  transition: opacity var(--transition-fast);
+}
+
+.nav-link:hover {
+  opacity: 1;
+}
+
+/* Apple Logo */
+.apple-logo {
+  width: 18px;
+  height: 18px;
+}
+
+/* Search Icon */
+.search-icon,
+.bag-icon {
+  width: 15px;
+  height: 15px;
+  opacity: 0.8;
+  transition: opacity var(--transition-fast);
+}
+
+.search-icon:hover,
+.bag-icon:hover {
+  opacity: 1;
+}
+
+/* Promo Text */
+.promo-text {
+  font-size: var(--font-size-sm);
+  color: var(--color-black);
+}
+
+.promo-link {
+  color: var(--color-blue);
+  transition: color var(--transition-fast);
+}
+
+.promo-link:hover {
+  text-decoration: underline;
+}
+
+/* Hero Title */
+.hero-title {
+  margin-bottom: var(--spacing-xs);
+}
+
+.hero-title-dark {
+  color: var(--color-black);
+}
+
+.hero-subtitle {
+  font-size: var(--font-size-xl);
+  color: var(--color-gray);
+}
+
+.hero-subtitle-dark {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.hero-price {
+  font-size: var(--font-size-lg);
+  color: var(--color-gray);
+}
+
+/* Text Links */
+.text-link {
+  font-size: var(--font-size-lg);
+  color: var(--color-blue);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: color var(--transition-fast);
+}
+
+.text-link:hover {
+  text-decoration: underline;
+}
+
+.text-link::after {
+  content: '>';
+  font-size: 14px;
+}
+
+.text-link-sm {
+  font-size: var(--font-size-base);
+}
+
+/* Product Card Titles */
+.product-title {
+  font-size: var(--font-size-2xl);
+}
+
+.product-subtitle {
+  font-size: var(--font-size-base);
+  color: var(--color-gray);
+}
+
+.product-subtitle-dark {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.product-tagline {
+  font-size: var(--font-size-xl);
+  color: var(--color-black);
+  margin-top: var(--spacing-xs);
+}
+
+.product-tagline-dark {
+  color: var(--color-white);
+}
+
+/* New Badge */
+.badge-new {
+  font-size: var(--font-size-xs);
+  color: #bf4800;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+/* Footer Links */
+.footer-link {
+  font-size: var(--font-size-xs);
+  color: var(--color-gray);
+  transition: color var(--transition-fast);
+}
+
+.footer-link:hover {
+  color: var(--color-black);
+  text-decoration: underline;
+}
+
+/* Footer Text */
+.footer-text {
+  font-size: var(--font-size-xs);
+  color: var(--color-gray);
+  line-height: 1.5;
+}
+
+.footer-text a {
+  color: var(--color-blue);
+}
+
+.footer-text a:hover {
+  text-decoration: underline;
+}
+
+/* Copyright */
+.copyright {
+  font-size: var(--font-size-xs);
+  color: var(--color-gray);
+}
+
+/* Country Selector */
+.country-selector {
+  font-size: var(--font-size-xs);
+  color: var(--color-gray);
+}
+
+/* SVG Icons */
+.icon {
+  fill: currentColor;
+}
+
+/* Product Image Styles */
+.product-image-iphone {
+  max-height: 380px;
+  object-fit: contain;
+}
+
+.product-image-macbook {
+  max-height: 340px;
+  object-fit: contain;
+}
+
+.product-image-ipad {
+  max-height: 320px;
+  object-fit: contain;
+}
+
+.product-image-watch {
+  max-height: 340px;
+  object-fit: contain;
+}
+
+.product-image-airpods {
+  max-height: 280px;
+  object-fit: contain;
+}
+
+/* Rainbow Text Effect for "Hello" */
+.rainbow-text {
+  background: linear-gradient(
+    90deg,
+    #ff3b30,
+    #ff9500,
+    #ffcc00,
+    #34c759,
+    #007aff,
+    #5856d6,
+    #af52de
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Responsive Components */
+@media (max-width: 734px) {
+  .text-link {
+    font-size: var(--font-size-base);
+  }
+  
+  .text-link-sm {
+    font-size: var(--font-size-sm);
+  }
+  
+  .hero-subtitle {
+    font-size: var(--font-size-lg);
+  }
+  
+  .product-tagline {
+    font-size: var(--font-size-lg);
+  }
+  
+  .product-image-iphone,
+  .product-image-macbook,
+  .product-image-ipad,
+  .product-image-watch,
+  .product-image-airpods {
+    max-height: 280px;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-image-iphone,
+  .product-image-macbook,
+  .product-image-ipad,
+  .product-image-watch,
+  .product-image-airpods {
+    max-height: 220px;
+  }
+}

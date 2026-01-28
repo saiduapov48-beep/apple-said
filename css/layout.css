@@ -1,0 +1,319 @@
+/* layout.css - сетка и расположение блоков (Flexbox / Grid) */
+
+/* Container */
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+}
+
+.container-wide {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+}
+
+/* Header Layout */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--color-nav-bg);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+}
+
+.header-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 44px;
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+}
+
+.header-nav-list {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+}
+
+/* Promo Banner */
+.promo-banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--spacing-sm) var(--spacing-lg);
+  background-color: var(--color-gray-light);
+  text-align: center;
+}
+
+/* Hero Section Layout */
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: center;
+  padding: var(--spacing-xl) var(--spacing-lg);
+  padding-top: 50px;
+  min-height: 580px;
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+}
+
+/* Hero iPhone 16 Pro */
+.hero-iphone-pro {
+  background-color: #000000;
+  background-image: url('https://www.apple.com/v/home/bz/images/heroes/iphone-16-pro/hero_iphone16pro_avail__euwzls69btea_largetall_2x.jpg');
+  background-position: center bottom;
+}
+
+/* Hero iPhone 16 */
+.hero-iphone {
+  background-color: #f5f5f7;
+  background-image: url('https://www.apple.com/v/home/bz/images/heroes/iphone-16/hero_iphone16_avail__euwzls69btea_largetall_2x.jpg');
+  background-position: center bottom;
+}
+
+.hero-section-dark {
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+
+.hero-section-light {
+  background-color: var(--color-white);
+  color: var(--color-black);
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+  max-width: 680px;
+}
+
+.hero-links {
+  display: flex;
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-sm);
+}
+
+.hero-image {
+  margin-top: var(--spacing-lg);
+  max-width: 100%;
+}
+
+/* Grid Sections */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  padding: 12px;
+  background-color: var(--color-gray-light);
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: center;
+  padding: var(--spacing-xl) var(--spacing-lg);
+  padding-top: 45px;
+  background-color: var(--color-white);
+  min-height: 580px;
+  overflow: hidden;
+  background-size: auto 70%;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+}
+
+.product-card-dark {
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+
+/* MacBook Pro Card */
+.card-macbook-pro {
+  background-image: url('https://www.apple.com/v/home/bz/images/promos/macbook-pro/promo_mbp_announce__fz0x8c8h0ds2_largetall_2x.jpg');
+}
+
+/* MacBook Air Card */
+.card-macbook-air {
+  background-image: url('https://www.apple.com/v/home/bz/images/promos/macbook-air-m3/promo_mba_m3__dw8dvypcgdc2_largetall_2x.jpg');
+}
+
+/* iPad Pro Card */
+.card-ipad-pro {
+  background-image: url('https://www.apple.com/v/home/bz/images/promos/ipad-pro/promo_ipadpro_announce__e3fx1zehevme_largetall_2x.jpg');
+}
+
+/* iPad Air Card */
+.card-ipad-air {
+  background-image: url('https://www.apple.com/v/home/bz/images/promos/ipad-air/promo_ipad_air_avail__cs9evmlc75hy_largetall_2x.jpg');
+}
+
+/* Apple Watch Series 10 Card */
+.card-watch-series {
+  background-image: url('https://www.apple.com/v/home/bz/images/promos/apple-watch-series-10/promo_watch_s10__dplaq53s5gom_largetall_2x.jpg');
+}
+
+/* Apple Watch Ultra 2 Card */
+.card-watch-ultra {
+  background-image: url('https://www.apple.com/v/home/bz/images/promos/apple-watch-ultra-2/promo_watch_ultra2_702__d5y9ixhf38a6_largetall_2x.jpg');
+}
+
+/* AirPods Pro 2 Card */
+.card-airpods-pro {
+  background-image: url('https://www.apple.com/v/home/bz/images/promos/airpods-pro-2/promo_airpodspro_hearing_health__e13kfg5z55y6_largetall_2x.jpg');
+}
+
+/* AirPods 4 Card */
+.card-airpods {
+  background-image: url('https://www.apple.com/v/home/bz/images/promos/airpods-4/promo_airpods4__b1m16sef29ue_largetall_2x.jpg');
+}
+
+.product-card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.product-card-image {
+  margin-top: auto;
+  max-width: 100%;
+}
+
+.product-links {
+  display: flex;
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-sm);
+}
+
+/* Footer Layout */
+.footer {
+  background-color: var(--color-footer-bg);
+  padding: var(--spacing-md) 0;
+  font-size: var(--font-size-xs);
+  color: var(--color-gray);
+}
+
+.footer-container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+}
+
+.footer-top {
+  padding-bottom: var(--spacing-sm);
+  border-bottom: 1px solid var(--color-footer-border);
+}
+
+.footer-nav {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--spacing-lg);
+  padding: var(--spacing-md) 0;
+  border-bottom: 1px solid var(--color-footer-border);
+}
+
+.footer-column h6 {
+  margin-bottom: var(--spacing-sm);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--color-black);
+}
+
+.footer-column ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: var(--spacing-sm);
+  gap: var(--spacing-sm);
+}
+
+.footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.footer-legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+}
+
+.footer-legal-links span {
+  color: var(--color-footer-border);
+}
+
+/* Responsive Layout */
+@media (max-width: 1068px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer-nav {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 734px) {
+  .header-nav-list {
+    gap: var(--spacing-md);
+  }
+  
+  .hero-section {
+    min-height: 500px;
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+  
+  .product-card {
+    min-height: 500px;
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+  
+  .footer-nav {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-nav {
+    padding: 0 var(--spacing-md);
+  }
+  
+  .header-nav-list {
+    gap: var(--spacing-sm);
+    font-size: var(--font-size-xs);
+  }
+  
+  .hero-links,
+  .product-links {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+  }
+  
+  .footer-nav {
+    grid-template-columns: 1fr;
+  }
+}
